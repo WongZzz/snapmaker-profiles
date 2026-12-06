@@ -58,7 +58,9 @@
   "filament_cost": ["20"],
   "filament_density": ["1.04"],
   "filament_deretraction_speed": ["nil"],
-  "filament_diameter": ["1.75"],
+  "filament_diameter": [
+    "2"
+  ],
   "filament_flow_ratio": ["1"],
   "filament_flow_support": ["standard"],
   "filament_is_support": ["0"],
