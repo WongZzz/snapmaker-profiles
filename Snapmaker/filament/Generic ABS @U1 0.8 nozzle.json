@@ -59,7 +59,7 @@
         "1.75"
     ],
     "filament_is_support": [
-        "0"
+        "1"
     ],
     "filament_long_retractions_when_cut": [
         "nil"
@@ -98,7 +98,7 @@
         "100%"
     ],
     "filament_soluble": [
-        "0"
+        "1"
     ],
     "filament_stamping_distance": [
         "0"
