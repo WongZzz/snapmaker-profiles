@@ -772,6 +772,18 @@
 						"zh_CN": "半透黄色"
 					},
 					"enabled": true
+				},
+				{
+					"sku": "12341",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#BE2626"
+					],
+					"color_name": {
+						"en": "1",
+						"zh_CN": "1"
+					}
 				}
 			]
 		},
