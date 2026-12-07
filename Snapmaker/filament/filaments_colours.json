@@ -785,6 +785,19 @@
 						"zh_CN": "1"
 					},
 					"TD": 123
+				},
+				{
+					"sku": "12344",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#040D46"
+					],
+					"TD": 44,
+					"color_name": {
+						"en": "2",
+						"zh_CN": "2"
+					}
 				}
 			]
 		},
