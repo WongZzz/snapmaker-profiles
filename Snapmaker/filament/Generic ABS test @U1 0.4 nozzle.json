@@ -1,0 +1,7 @@
+{
+  "type": "filament",
+  "instantiation": "true",
+  "name": "Generic ABS test @U1 0.4 nozzle",
+  "inherits": "Generic ABS @U1 base",
+  "from": "Snapmaker"
+}
