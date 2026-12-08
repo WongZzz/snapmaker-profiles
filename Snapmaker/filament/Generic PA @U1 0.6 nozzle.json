@@ -15,7 +15,9 @@
   "nozzle_temperature_range_low": ["240"],
   "overhang_fan_speed": ["95"],
   "overhang_fan_threshold": ["10%"],
-  "required_nozzle_HRC": ["3"],
+  "required_nozzle_HRC": [
+    "5"
+  ],
   "slow_down_layer_time": ["8"],
   "slow_down_min_speed": ["10"],
   "compatible_printers": ["Snapmaker U1 (0.6 nozzle)"],
@@ -56,7 +58,9 @@
   "filament_cost": ["20"],
   "filament_density": ["1.04"],
   "filament_deretraction_speed": ["nil"],
-  "filament_diameter": ["1.75"],
+  "filament_diameter": [
+    "2"
+  ],
   "filament_flow_ratio": ["1"],
   "filament_flow_support": ["standard"],
   "filament_is_support": ["0"],
