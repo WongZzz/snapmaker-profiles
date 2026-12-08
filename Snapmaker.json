@@ -1,6 +1,6 @@
 {
   "name": "Snapmaker",
-  "version": "02.03.17.10",
+  "version": "02.03.17.11",
   "force_update": "0",
   "description": "Snapmaker configurations",
   "machine_model_list": [
@@ -1695,10 +1695,6 @@
     {
       "name": "Generic ABS @U1 0.4 nozzle",
       "sub_path": "filament/Generic ABS @U1 0.4 nozzle.json"
-    },
-    {
-      "name": "Generic ABS test @U1 0.4 nozzle",
-      "sub_path": "filament/Generic ABS test @U1 0.4 nozzle.json"
     },
     {
       "name": "Snapmaker PLA-CF @U1 0.4 nozzle",
