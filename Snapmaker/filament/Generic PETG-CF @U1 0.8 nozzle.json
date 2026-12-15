@@ -363,7 +363,7 @@
         "14"
     ],
     "filament_retract_length_toolchange": [
-        "10"
+        "5"
     ],
     "filament_retraction_distances_when_ec": [
         "nil"

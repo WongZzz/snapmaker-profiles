@@ -707,12 +707,96 @@
 			"filament_name": "Snapmaker PLA Full Spectrum @U1",
 			"filament_type": "PLA Full Spectrum",
 			"enabled": true,
+			"bundles": [
+				{
+					"visible": false,
+					"bundle_name": {
+						"en": "White bundle"
+					},
+					"skus": [
+						"34267",
+						"34268",
+						"34269",
+						"34266"
+					]
+				},
+				{
+					"visible": false,
+					"bundle_name": {
+						"en": "Grey bundle"
+					},
+					"skus": [
+						"34262",
+						"34263",
+						"34264",
+						"34265"
+					]
+				}
+			],
 			"filament_color": [
 				{
-					"sku": "34265",
-					"TD": 8.8,
+					"sku": "34262",
+					"visible": false,
+					"TD": 6.4,
 					"mode": 0,
 					"filament_color": [
+						"#008BB3"
+					],
+					"full_spectrum_material_id": "cmyg:cyan",
+					"legacy_filament_color": [
+						"#08ABFB"
+					],
+					"color_name": {
+						"en": "Semi-Translucent Cyan",
+						"zh_CN": "半透青色"
+					},
+					"enabled": true
+				},
+				{
+					"sku": "34263",
+					"visible": false,
+					"TD": 5,
+					"mode": 0,
+					"filament_color": [
+						"#AD4A76"
+					],
+					"full_spectrum_material_id": "cmyg:magenta",
+					"legacy_filament_color": [
+						"#D93B90"
+					],
+					"color_name": {
+						"en": "Semi-Translucent Magenta",
+						"zh_CN": "半透品红"
+					},
+					"enabled": true
+				},
+				{
+					"sku": "34264",
+					"visible": false,
+					"TD": 9.7,
+					"mode": 0,
+					"filament_color": [
+						"#EBBE00"
+					],
+					"full_spectrum_material_id": "cmyg:yellow",
+					"legacy_filament_color": [
+						"#F9ED3D"
+					],
+					"color_name": {
+						"en": "Semi-Translucent Yellow",
+						"zh_CN": "半透黄色"
+					},
+					"enabled": true
+				},
+				{
+					"sku": "34265",
+					"TD": 7.65,
+					"mode": 0,
+					"filament_color": [
+						"#7B7F80"
+					],
+					"full_spectrum_material_id": "cmyg:gray",
+					"legacy_filament_color": [
 						"#9199A4"
 					],
 					"color_name": {
@@ -724,8 +808,12 @@
 				{
 					"sku": "34266",
 					"mode": 0,
-					"TD": 6.5,
+					"TD": 9.3,
 					"filament_color": [
+						"#E2E5E0"
+					],
+					"full_spectrum_material_id": "cmyw:white",
+					"legacy_filament_color": [
 						"#F5F4F2"
 					],
 					"color_name": {
@@ -736,9 +824,13 @@
 				},
 				{
 					"sku": "34267",
-					"TD": 5.5,
+					"TD": 7.1,
 					"mode": 0,
 					"filament_color": [
+						"#008FC0"
+					],
+					"full_spectrum_material_id": "cmyw:cyan",
+					"legacy_filament_color": [
 						"#00C3FF"
 					],
 					"color_name": {
@@ -749,9 +841,13 @@
 				},
 				{
 					"sku": "34268",
-					"TD": 5.5,
+					"TD": 7.8,
 					"mode": 0,
 					"filament_color": [
+						"#DA548F"
+					],
+					"full_spectrum_material_id": "cmyw:magenta",
+					"legacy_filament_color": [
 						"#F54399"
 					],
 					"color_name": {
@@ -762,9 +858,13 @@
 				},
 				{
 					"sku": "34269",
-					"TD": 9.5,
+					"TD": 13.3,
 					"mode": 0,
 					"filament_color": [
+						"#D9B500"
+					],
+					"full_spectrum_material_id": "cmyw:yellow",
+					"legacy_filament_color": [
 						"#FAE727"
 					],
 					"color_name": {
@@ -772,32 +872,6 @@
 						"zh_CN": "半透黄色"
 					},
 					"enabled": true
-				},
-				{
-					"sku": "12341",
-					"enabled": true,
-					"mode": 0,
-					"filament_color": [
-						"#BE2626"
-					],
-					"color_name": {
-						"en": "1",
-						"zh_CN": "1"
-					},
-					"TD": 123
-				},
-				{
-					"sku": "12344",
-					"enabled": true,
-					"mode": 0,
-					"filament_color": [
-						"#040D46"
-					],
-					"TD": 44,
-					"color_name": {
-						"en": "2",
-						"zh_CN": "2"
-					}
 				}
 			]
 		},
@@ -2636,6 +2710,58 @@
 						"zh_CN": "蓝绿湖光"
 					},
 					"enabled": true
+				}
+			]
+		},
+		{
+			"filament_id": "1",
+			"filament_name": "Snapmaker PAHT-CF @U1",
+			"filament_type": "PAHT-CF",
+			"enabled": true,
+			"filament_color": [
+				{
+					"sku": "34368",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#4B4B4A"
+					],
+					"color_name": {
+						"en": "Charcoal Gray",
+						"zh_CN": "炭灰色"
+					}
+				}
+			]
+		},
+		{
+			"filament_id": "1",
+			"filament_name": "Snapmaker PLA Aero @U1",
+			"filament_type": "PLA Aero",
+			"enabled": true,
+			"filament_color": [
+				{
+					"sku": "34370",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#F8F8F4"
+					],
+					"color_name": {
+						"en": "White",
+						"zh_CN": "白色"
+					}
+				},
+				{
+					"sku": "34371",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#C7CAC2"
+					],
+					"color_name": {
+						"en": "Light Gray",
+						"zh_CN": "浅灰色"
+					}
 				}
 			]
 		}
