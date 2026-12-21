@@ -503,6 +503,18 @@
 						"en": "test red",
 						"zh_CN": "测试红"
 					}
+				},
+				{
+					"sku": "34991",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#345667"
+					],
+					"color_name": {
+						"en": "test 1",
+						"zh_CN": "测试 1"
+					}
 				}
 			]
 		},
@@ -1851,6 +1863,19 @@
 						"zh_CN": "梅子紫"
 					},
 					"enabled": true
+				},
+				{
+					"sku": "35000",
+					"enabled": true,
+					"mode": 1,
+					"filament_color": [
+						"#FF0000",
+						"#0000FF"
+					],
+					"color_name": {
+						"en": "Test Blue",
+						"zh_CN": "测试蓝"
+					}
 				}
 			]
 		},
@@ -2773,6 +2798,24 @@
 					"color_name": {
 						"en": "Light Gray",
 						"zh_CN": "浅灰色"
+					}
+				}
+			]
+		},
+		{
+			"filament_name": "test",
+			"enabled": true,
+			"filament_color": [
+				{
+					"sku": "00001",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#0000FF"
+					],
+					"color_name": {
+						"en": "test blue",
+						"zh_CN": "测试蓝"
 					}
 				}
 			]
