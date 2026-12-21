@@ -1168,6 +1168,18 @@
 						"zh_CN": "长春花紫"
 					},
 					"enabled": true
+				},
+				{
+					"sku": "35002",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#111111"
+					],
+					"color_name": {
+						"en": "test",
+						"zh_CN": "测试黑"
+					}
 				}
 			]
 		},
