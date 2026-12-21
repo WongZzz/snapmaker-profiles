@@ -493,18 +493,6 @@
 					"enabled": true
 				},
 				{
-					"sku": "34999",
-					"enabled": true,
-					"mode": 0,
-					"filament_color": [
-						"#FF0000"
-					],
-					"color_name": {
-						"en": "test red",
-						"zh_CN": "测试红"
-					}
-				},
-				{
 					"sku": "34991",
 					"enabled": true,
 					"mode": 0,
