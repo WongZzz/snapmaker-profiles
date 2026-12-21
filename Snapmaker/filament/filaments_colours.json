@@ -1876,14 +1876,6 @@
 						"en": "Test Blue",
 						"zh_CN": "测试蓝"
 					}
-				},
-				{
-					"sku": "35001",
-					"enabled": true,
-					"mode": 0,
-					"filament_color": [
-						"#FF1111"
-					]
 				}
 			]
 		},
