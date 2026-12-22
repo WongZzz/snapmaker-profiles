@@ -172,5 +172,8 @@
   "is_custom_defined": "0",
   "filament_is_support": [
     "1"
+  ],
+  "filament_density": [
+    "1.07"
   ]
 }
