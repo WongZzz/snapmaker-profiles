@@ -20,7 +20,7 @@
   ],
   "compatible_prints": [],
   "complete_print_exhaust_fan_speed": [
-    "80"
+    null
   ],
   "during_print_exhaust_fan_speed": [
     "60"
