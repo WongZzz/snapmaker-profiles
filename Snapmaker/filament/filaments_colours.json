@@ -127,6 +127,19 @@
 						"zh_CN": "深灰色"
 					},
 					"enabled": true
+				},
+				{
+					"sku": "35003",
+					"enabled": true,
+					"mode": 1,
+					"filament_color": [
+						"#FFFFFF",
+						"#111111"
+					],
+					"color_name": {
+						"en": "hun",
+						"zh_CN": "混"
+					}
 				}
 			]
 		},
