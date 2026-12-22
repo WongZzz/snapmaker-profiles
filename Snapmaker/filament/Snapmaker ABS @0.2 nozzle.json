@@ -169,5 +169,8 @@
   "filament_unload_time": [
     "0"
   ],
-  "is_custom_defined": "0"
+  "is_custom_defined": "0",
+  "filament_is_support": [
+    "1"
+  ]
 }
