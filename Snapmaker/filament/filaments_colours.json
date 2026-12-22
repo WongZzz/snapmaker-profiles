@@ -1508,11 +1508,11 @@
 					"sku": "34065",
 					"mode": 0,
 					"filament_color": [
-						"#E72F1D"
+						"#E72F1F"
 					],
 					"color_name": {
-						"en": "Red",
-						"zh_CN": "红色"
+						"en": "Red->test red",
+						"zh_CN": "红色->测试红"
 					},
 					"enabled": true
 				},
