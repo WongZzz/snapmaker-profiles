@@ -1736,11 +1736,11 @@
 					"sku": "34120",
 					"mode": 0,
 					"filament_color": [
-						"#00FF00"
+						"#AB4F11"
 					],
 					"color_name": {
-						"en": "Pure White->green",
-						"zh_CN": "纯白色->绿"
+						"en": "test",
+						"zh_CN": "绿>棕"
 					},
 					"enabled": true
 				},
