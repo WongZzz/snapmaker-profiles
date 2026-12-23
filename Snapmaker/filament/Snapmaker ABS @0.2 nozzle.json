@@ -175,5 +175,8 @@
   ],
   "filament_density": [
     "1.07"
+  ],
+  "default_filament_colour": [
+    "11"
   ]
 }
