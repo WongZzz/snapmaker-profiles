@@ -1493,18 +1493,6 @@
 					"enabled": true
 				},
 				{
-					"sku": "34065",
-					"mode": 0,
-					"filament_color": [
-						"#E72F1F"
-					],
-					"color_name": {
-						"en": "Red->test red",
-						"zh_CN": "红色->测试红"
-					},
-					"enabled": true
-				},
-				{
 					"sku": "34066",
 					"mode": 0,
 					"filament_color": [
@@ -1592,11 +1580,11 @@
 					"sku": "34073",
 					"mode": 0,
 					"filament_color": [
-						"#D9DFE5"
+						"#D9DFE8"
 					],
 					"color_name": {
-						"en": "Cool White",
-						"zh_CN": "冷白色"
+						"en": "Cool White-1",
+						"zh_CN": "冷白色-1"
 					},
 					"enabled": true
 				},
@@ -1851,6 +1839,18 @@
 						"zh_CN": "梅子紫"
 					},
 					"enabled": true
+				},
+				{
+					"sku": "35007",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#456331"
+					],
+					"color_name": {
+						"en": "test1",
+						"zh_CN": "测试1"
+					}
 				}
 			]
 		},
