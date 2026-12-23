@@ -128,6 +128,19 @@
 						"en": "test",
 						"zh_CN": "测试"
 					}
+				},
+				{
+					"sku": "35009",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#FFFFFF",
+						"#123456"
+					],
+					"color_name": {
+						"en": "test1",
+						"zh_CN": "测试1"
+					}
 				}
 			]
 		},
