@@ -20,7 +20,7 @@
   ],
   "compatible_prints": [],
   "complete_print_exhaust_fan_speed": [
-    "80"
+    null
   ],
   "during_print_exhaust_fan_speed": [
     "60"
@@ -116,7 +116,7 @@
     "3"
   ],
   "filament_vendor": [
-    "Snapmaker"
+    "Snapmaker-1"
   ],
   "filament_wipe": [
     "nil"
@@ -169,5 +169,11 @@
   "filament_unload_time": [
     "0"
   ],
-  "is_custom_defined": "0"
+  "is_custom_defined": "0",
+  "filament_is_support": [
+    "1"
+  ],
+  "filament_density": [
+    "1.07"
+  ]
 }
