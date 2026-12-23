@@ -195,19 +195,6 @@
 						"zh_CN": "白色"
 					},
 					"enabled": true
-				},
-				{
-					"sku": "35005",
-					"enabled": true,
-					"mode": 0,
-					"filament_color": [
-						"#FFFFFF",
-						"#111111"
-					],
-					"color_name": {
-						"en": "test",
-						"zh_CN": "测试"
-					}
 				}
 			]
 		},
