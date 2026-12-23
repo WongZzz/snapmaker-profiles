@@ -16,5 +16,11 @@
   ],
   "nozzle_diameter": [
     "0.2"
+  ],
+  "printable_area": [
+    "0x1",
+    "230x0",
+    "230x250",
+    "0x250"
   ]
 }
