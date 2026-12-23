@@ -21,18 +21,6 @@
 					"enabled": true
 				},
 				{
-					"sku": "34238",
-					"mode": 0,
-					"filament_color": [
-						"#000000"
-					],
-					"color_name": {
-						"en": "Black-2",
-						"zh_CN": "黑色-2"
-					},
-					"enabled": true
-				},
-				{
 					"sku": "34239",
 					"mode": 0,
 					"filament_color": [
