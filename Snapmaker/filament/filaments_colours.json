@@ -196,7 +196,8 @@
 						"en": "Black",
 						"zh_CN": "黑色"
 					},
-					"enabled": true
+					"enabled": true,
+					"test": "123"
 				},
 				{
 					"sku": "34256",
@@ -210,7 +211,8 @@
 					},
 					"enabled": true
 				}
-			]
+			],
+			"test": "test"
 		},
 		{
 			"filament_id": "GFG96",
