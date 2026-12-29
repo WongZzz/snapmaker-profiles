@@ -2379,6 +2379,18 @@
 						"zh_CN": "黄色"
 					},
 					"enabled": true
+				},
+				{
+					"sku": "35013",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#6666FF"
+					],
+					"color_name": {
+						"en": "test",
+						"zh_CN": "测试"
+					}
 				}
 			]
 		},
