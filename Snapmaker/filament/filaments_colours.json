@@ -222,6 +222,18 @@
 						"en": "test",
 						"zh_CN": "测试绿"
 					}
+				},
+				{
+					"sku": "35012",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#122FFF"
+					],
+					"color_name": {
+						"en": "test blue",
+						"zh_CN": "测试蓝"
+					}
 				}
 			],
 			"test": "test"
