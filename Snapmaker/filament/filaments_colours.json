@@ -154,11 +154,11 @@
 					"sku": "34252",
 					"mode": 0,
 					"filament_color": [
-						"#FFE800"
+						"#FFE811"
 					],
 					"color_name": {
-						"en": "Yellow",
-						"zh_CN": "黄色"
+						"en": "test-Yellow",
+						"zh_CN": "测试-黄色"
 					},
 					"enabled": true
 				},
@@ -1529,18 +1529,6 @@
 					"color_name": {
 						"en": "Purple",
 						"zh_CN": "紫色"
-					},
-					"enabled": true
-				},
-				{
-					"sku": "34067",
-					"mode": 0,
-					"filament_color": [
-						"#F97429"
-					],
-					"color_name": {
-						"en": "Orange",
-						"zh_CN": "橙色"
 					},
 					"enabled": true
 				},
