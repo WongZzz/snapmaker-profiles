@@ -56,10 +56,10 @@
         "1.04"
     ],
     "filament_diameter": [
-        "1.75"
+        "2"
     ],
     "filament_is_support": [
-        "0"
+        "1"
     ],
     "filament_long_retractions_when_cut": [
         "nil"
@@ -152,7 +152,7 @@
         "1"
     ],
     "required_nozzle_HRC": [
-        "3"
+        "4"
     ],
     "supertack_plate_temp": [
         "35"
