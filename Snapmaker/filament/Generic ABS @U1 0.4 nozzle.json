@@ -321,5 +321,6 @@
         "40"
     ],
     "version": "0.0.0.0",
-    "renamed_from": "Generic ABS"
+    "renamed_from": "Generic ABS",
+    "filament_tower_interface_print_temp": "-2"
 }
