@@ -53,10 +53,10 @@
         "1"
     ],
     "filament_density": [
-        "1.04"
+        "1.05"
     ],
     "filament_diameter": [
-        "1.75"
+        "1.76"
     ],
     "filament_is_support": [
         "1"
@@ -164,7 +164,7 @@
         "-1"
     ],
     "temperature_vitrification": [
-        "100"
+        "101"
     ],
     "textured_cool_plate_temp": [
         "40"
