@@ -134,7 +134,7 @@
         "0"
     ],
     "internal_bridge_fan_speed": [
-        "-1"
+        "-2"
     ],
     "ironing_fan_speed": [
         "-1"
@@ -143,10 +143,10 @@
         "280"
     ],
     "nozzle_temperature_range_low": [
-        "240"
+        "241"
     ],
     "overhang_fan_threshold": [
-        "25%"
+        "26%"
     ],
     "reduce_fan_stop_start_freq": [
         "1"

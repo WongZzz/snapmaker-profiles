@@ -517,6 +517,18 @@
 						"zh_CN": "墨蓝色"
 					},
 					"enabled": true
+				},
+				{
+					"sku": "35019",
+					"enabled": true,
+					"mode": 0,
+					"filament_color": [
+						"#72FFFF"
+					],
+					"color_name": {
+						"en": "test-001",
+						"zh_CN": "测试-001"
+					}
 				}
 			]
 		},
@@ -1567,18 +1579,6 @@
 					"enabled": true
 				},
 				{
-					"sku": "34071",
-					"mode": 0,
-					"filament_color": [
-						"#FFC0CB"
-					],
-					"color_name": {
-						"en": "Pink",
-						"zh_CN": "粉色"
-					},
-					"enabled": true
-				},
-				{
 					"sku": "34072",
 					"mode": 0,
 					"filament_color": [
@@ -1774,11 +1774,11 @@
 					"sku": "34124",
 					"mode": 0,
 					"filament_color": [
-						"#911821"
+						"#00FF00"
 					],
 					"color_name": {
 						"en": "Burgundy Red",
-						"zh_CN": "勃艮第红"
+						"zh_CN": "勃艮第绿"
 					},
 					"enabled": true
 				},
