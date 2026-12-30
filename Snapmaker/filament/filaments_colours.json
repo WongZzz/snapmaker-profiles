@@ -1567,18 +1567,6 @@
 					"enabled": true
 				},
 				{
-					"sku": "34071",
-					"mode": 0,
-					"filament_color": [
-						"#FFC0CB"
-					],
-					"color_name": {
-						"en": "Pink",
-						"zh_CN": "粉色"
-					},
-					"enabled": true
-				},
-				{
 					"sku": "34072",
 					"mode": 0,
 					"filament_color": [
