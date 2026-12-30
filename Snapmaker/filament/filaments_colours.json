@@ -87,8 +87,8 @@
 						"#5BC2E7"
 					],
 					"color_name": {
-						"en": "Light Blue",
-						"zh_CN": "浅蓝色"
+						"en": "Test Light Blue",
+						"zh_CN": "测试 浅蓝色"
 					},
 					"enabled": true
 				},
@@ -115,19 +115,6 @@
 						"zh_CN": "深灰色"
 					},
 					"enabled": true
-				},
-				{
-					"sku": "35009",
-					"enabled": true,
-					"mode": 0,
-					"filament_color": [
-						"#FFFFFF",
-						"#123456"
-					],
-					"color_name": {
-						"en": "test1",
-						"zh_CN": "测试1"
-					}
 				},
 				{
 					"sku": "35008",
